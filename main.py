@@ -72,6 +72,8 @@ class CommunityManagerBot(commands.Bot):
         
         # Initialize database
         from utils.database import DatabaseManager
+import utils.transport
+import utils.session
         self.db = DatabaseManager(DATABASE_PATH)
         self.db.init_database()
         

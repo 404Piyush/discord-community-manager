@@ -1,7 +1,6 @@
 # Sensitive Configuration Files
 config.env
 *.env
-.env*
 
 # Database and Data Files
 data/
@@ -39,7 +38,6 @@ share/python-wheels/
 MANIFEST
 
 # Virtual Environments
-.env
 .venv
 env/
 venv/
@@ -48,7 +46,6 @@ env.bak/
 venv.bak/
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -78,3 +75,9 @@ error_logs.txt
 *.bak
 *.backup
 backup/ 
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
